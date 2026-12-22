@@ -2147,6 +2147,24 @@
       .store-switcher { justify-content: flex-start; padding: 6px 10px; gap: 5px; }
       .sw-pill { font-size: 11px; padding: 4px 9px; }
     }
+
+    /* === EXACT FIX: .cmp-card.is-rank-1 / .cmp-card.best / .rank-chip.r1 / .receipt (남구점 핑크·딥베리) === */
+    :root:not([data-theme="dark"]) .cmp-card.is-rank-1,
+    :root:not([data-theme="dark"]) .cmp-card.best {
+      border: 2.5px solid #EC4899 !important;
+      box-shadow: 0 12px 28px rgba(236, 72, 153, 0.16) !important;
+    }
+    :root[data-theme="dark"] .cmp-card.is-rank-1,
+    :root[data-theme="dark"] .cmp-card.best {
+      border: 2.5px solid #EC4899 !important;
+      box-shadow: 0 12px 28px rgba(236, 72, 153, 0.22) !important;
+    }
+    :root:not([data-theme="dark"]) .rank-chip.r1 { background: #DB2777 !important; color: #FFFFFF !important; }
+    :root[data-theme="dark"] .rank-chip.r1 { background: #EC4899 !important; color: #FFFFFF !important; }
+    :root:not([data-theme="dark"]) .receipt { border: 1.5px solid #F9A8D4 !important; }
+    :root:not([data-theme="dark"]) .receipt-total,
+    :root:not([data-theme="dark"]) .receipt-big { border-bottom-color: #F9A8D4 !important; }
+    :root[data-theme="dark"] .receipt { border: 1.5px solid rgba(244, 114, 182, 0.42) !important; }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
