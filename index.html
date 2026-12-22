@@ -2239,7 +2239,7 @@
             <p>아니요! <strong>6개월 유지 후</strong> 아래 최저 요금제까지는 위약금 없이 하향하실 수 있습니다.<br>
             • <strong>SKT</strong>: 109,000원 → <strong>45,000원</strong>까지 가능<br>
             • <strong>KT</strong>: 120,000원 → <strong>50,000원</strong>까지 가능<br>
-            • <strong>LG U+</strong>: 125,000원 → <strong>47,000원</strong>까지 가능<br>
+            • <strong>LG U+</strong>: 115,000원 → <strong>47,000원</strong>까지 가능<br>
             <span style="color:var(--red);font-weight:700;">※ 이 금액 미만으로 하향 시 통신사 위약금이 발생합니다.</span></p>
           </details>
           <details class="faq-item">
@@ -2332,21 +2332,21 @@
 
   <script>
     const PRICE_SHEET = [
-  { id:'s26', cat:'s26', name:'갤럭시 S26', defaultMode:'gongsi', prices:{ SKT:[-15,0], KT:[-35,-15], 'LGU+':[-50,-20] } },
-  { id:'s26p', cat:'s26', name:'갤럭시 S26+', defaultMode:'gongsi', prices:{ SKT:[9,19], KT:[0,15], 'LGU+':[-25,5] } },
-  { id:'s26u', cat:'s26', name:'갤럭시 S26 Ultra', defaultMode:'gongsi', prices:{ SKT:[45,55], KT:[35,49], 'LGU+':[9,39] } },
-  { id:'flip8', cat:'fold', name:'갤럭시 Z 플립8', defaultMode:'gongsi', prices:{ SKT:[25,39], KT:[35,35], 'LGU+':[9,19] } },
-  { id:'fold8', cat:'fold', name:'갤럭시 Z 폴드8', defaultMode:'gongsi', prices:{ SKT:[95,85], KT:[79,89], 'LGU+':[75,69] } },
-  { id:'fold8u', cat:'fold', name:'갤럭시 Z 폴드8 Ultra', defaultMode:'gongsi', prices:{ SKT:[115,129], KT:[125,129], 'LGU+':[99,109] } },
-  { id:'ip18p', cat:'iphone', name:'아이폰 18 Pro', defaultMode:'gongsi', prices:{ SKT:[79,99], KT:[65,85], 'LGU+':[59,79] } },
-  { id:'ip18pm', cat:'iphone', name:'아이폰 18 Pro Max', badge:'선약', defaultMode:'sunyak', prices:{ SKT:[159,145], KT:[135,149], 'LGU+':[125,145] } },
-  { id:'duo', cat:'iphone', name:'아이폰 Duo', defaultMode:'gongsi', prices:{ SKT:[239,249], KT:[235,239], 'LGU+':[245,249] } },
-  { id:'ip17', cat:'iphone', name:'아이폰 17', defaultMode:'gongsi', prices:{ SKT:[49,35], KT:[19,35], 'LGU+':[15,55] } },
-  { id:'ip17a', cat:'iphone', name:'아이폰 17 Air', defaultMode:'gongsi', prices:{ SKT:[-10,-10], KT:[0,9], 'LGU+':[29,65] } },
-  { id:'ip17p', cat:'iphone', name:'아이폰 17 Pro', defaultMode:'gongsi', prices:{ SKT:[79,79], KT:[55,59], 'LGU+':[49,85] } },
-  { id:'s25', cat:'s25', name:'갤럭시 S25', defaultMode:'gongsi', prices:{ SKT:[null,null], KT:[-55,-35], 'LGU+':[-40,-30] } },
-  { id:'s25p', cat:'s25', name:'갤럭시 S25+', defaultMode:'gongsi', prices:{ SKT:[15,19], KT:[-40,-25], 'LGU+':[-20,-10] } },
-  { id:'s25u', cat:'s25', name:'갤럭시 S25 Ultra', defaultMode:'gongsi', prices:{ SKT:[45,49], KT:[-10,5], 'LGU+':[null,null] } },
+  { id:'s26', cat:'s26', name:'갤럭시 S26', defaultMode:'gongsi', prices:{ SKT:{mnp:-15,chg:0}, KT:{mnp:-35,chg:-15}, 'LGU+':{mnp:-50,chg:-20} } },
+  { id:'s26p', cat:'s26', name:'갤럭시 S26+', defaultMode:'gongsi', prices:{ SKT:{mnp:9,chg:19}, KT:{mnp:0,chg:15}, 'LGU+':{mnp:-25,chg:5} } },
+  { id:'s26u', cat:'s26', name:'갤럭시 S26 Ultra', defaultMode:'gongsi', prices:{ SKT:{mnp:45,chg:55}, KT:{mnp:35,chg:49}, 'LGU+':{mnp:9,chg:39} } },
+  { id:'flip8', cat:'fold', name:'갤럭시 Z 플립8', defaultMode:'gongsi', prices:{ SKT:{mnp:25,chg:39}, KT:{mnp:35,chg:35}, 'LGU+':{mnp:9,chg:19} } },
+  { id:'fold8', cat:'fold', name:'갤럭시 Z 폴드8', defaultMode:'gongsi', prices:{ SKT:{mnp:95,chg:85}, KT:{mnp:79,chg:89}, 'LGU+':{mnp:75,chg:69} } },
+  { id:'fold8u', cat:'fold', name:'갤럭시 Z 폴드8 Ultra', defaultMode:'gongsi', prices:{ SKT:{mnp:115,chg:129}, KT:{mnp:125,chg:129}, 'LGU+':{mnp:99,chg:109} } },
+  { id:'ip18p', cat:'iphone', name:'아이폰 18 Pro', defaultMode:'gongsi', prices:{ SKT:{mnp:79,chg:99}, KT:{mnp:65,chg:85}, 'LGU+':{mnp:59,chg:79} } },
+  { id:'ip18pm', cat:'iphone', name:'아이폰 18 Pro Max', badge:'선약', defaultMode:'sunyak', prices:{ SKT:{mnp:159,chg:145}, KT:{mnp:135,chg:149}, 'LGU+':{mnp:125,chg:145} } },
+  { id:'duo', cat:'iphone', name:'아이폰 Duo', defaultMode:'gongsi', prices:{ SKT:{mnp:239,chg:249}, KT:{mnp:235,chg:239}, 'LGU+':{mnp:245,chg:249} } },
+  { id:'ip17', cat:'iphone', name:'아이폰 17', defaultMode:'gongsi', prices:{ SKT:{mnp:49,chg:35}, KT:{mnp:19,chg:35}, 'LGU+':{mnp:15,chg:55} } },
+  { id:'ip17a', cat:'iphone', name:'아이폰 17 Air', defaultMode:'gongsi', prices:{ SKT:{mnp:-10,chg:-10}, KT:{mnp:0,chg:9}, 'LGU+':{mnp:29,chg:65} } },
+  { id:'ip17p', cat:'iphone', name:'아이폰 17 Pro', defaultMode:'gongsi', prices:{ SKT:{mnp:79,chg:79}, KT:{mnp:55,chg:59}, 'LGU+':{mnp:49,chg:85} } },
+  { id:'s25', cat:'s25', name:'갤럭시 S25', defaultMode:'gongsi', prices:{ SKT:null, KT:{mnp:-55,chg:-35}, 'LGU+':{mnp:-40,chg:-30} } },
+  { id:'s25p', cat:'s25', name:'갤럭시 S25+', defaultMode:'gongsi', prices:{ SKT:{mnp:15,chg:19}, KT:{mnp:-40,chg:-25}, 'LGU+':{mnp:-20,chg:-10} } },
+  { id:'s25u', cat:'s25', name:'갤럭시 S25 Ultra', defaultMode:'gongsi', prices:{ SKT:{mnp:45,chg:49}, KT:{mnp:-10,chg:5}, 'LGU+':null } },
 ];
 
     const PLANS = {
@@ -2379,7 +2379,7 @@
       ],
       'LGU+': [
         { id: 'lg_130', name: '플러스플랜 130 (무제한 · 130,000원)', price: 130000 },
-        { id: 'lg_125', name: '플러스플랜 125 (무제한 · 125,000원)', price: 125000 },
+        { id: 'lg_115', name: '플러스플랜115 (무제한 · 115,000원)', price: 115000 },
         { id: 'lg_115', name: '플러스플랜 115 (무제한 · 115,000원)', price: 115000 },
         { id: 'lg_105', name: '플러스플랜 105 (무제한 · 105,000원)', price: 105000 },
         { id: 'lg_95',  name: '플러스플랜 95 (무제한 · 95,000원)',   price: 95000 },
@@ -2432,7 +2432,7 @@
     const DEFAULT_PLAN = {
       'SKT':  { id: 'sk_109',    price: 109000 },
       'KT':   { id: 'kt_double', price: 120000 },
-      'LGU+': { id: 'lg_125',    price: 125000 }
+      'LGU+': { id: 'lg_115',    price: 115000 }
     };
     const MIN_DOWNGRADE_PLAN = { 'SKT': 45000, 'KT': 50000, 'LGU+': 47000 };
     function getInsPrice(carrier, modelId) {
@@ -2458,26 +2458,21 @@
     }
     const CARRIER_ADDONS = {
       'SKT': [
-        { id: 'sk_call3', name: '마이스마트콜3', monthly: 3500, priceLabel: '월 3,500원', periodLabel: 'M+1 (2개월 · 총 7,000원)', keepCost: 7000, skipFee: 30000, recommended: true },
-        { id: 'sk_ins',   name: '파손 보험', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+1 (2개월 · 보험료 기종별)', keepCost: 0, skipFee: 50000, recommended: true },
-        { id: 'sk_watch', name: '스마트 워치 동시 가입', monthly: 0, priceLabel: '무료', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: false },
+        { id: 'sk_call3', name: '마이스마트콜3', monthly: 3500, priceLabel: '월 3,500원', periodLabel: 'M+1 (당월+1개월 · 실 부담 7,000원)', keepCost: 7000, skipFee: 30000, recommended: true },
+        { id: 'sk_ins',   name: '휴대폰 보험 (기종별 파손)', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+3 (당월+3개월)', keepCost: 0, skipFee: 50000, recommended: true },
         { id: 'sk_007',   name: '00700 국제전화', monthly: 11000, priceLabel: '월 11,000원', periodLabel: '185일', keepCost: 66000, skipFee: 50000, recommended: false }
       ],
       'KT': [
-        { id: 'kt_ess',   name: '필수팩', monthly: 9900, priceLabel: '월 9,900원', periodLabel: 'M+4 (5개월 · 총 49,500원)', keepCost: 49500, skipFee: 60000, recommended: true },
-        { id: 'kt_ins',   name: '파손 보험', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+3 (4개월 · 보험료 기종별)', keepCost: 0, skipFee: 50000, recommended: true },
-        { id: 'kt_qanda', name: '콴다 프리미엄', monthly: 18500, priceLabel: '월 18,500원', periodLabel: 'M+5 (6개월 · 총 111,000원)', keepCost: 111000, skipFee: 50000, recommended: false },
-        { id: 'kt_watch', name: '스마트 워치 동시 가입', monthly: 0, priceLabel: '무료', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: false },
-        { id: 'kt_007',   name: '00700 국제전화', monthly: 11000, priceLabel: '월 11,000원', periodLabel: '185일', keepCost: 66000, skipFee: 50000, recommended: false },
-        { id: 'kt_wj',    name: '웅진 프리드', monthly: 0, priceLabel: '월 59,800원 (전액 캐쉬백)', periodLabel: '13회 납부 후 해지 · 다음 달 말일 전액 캐쉬백', keepCost: 0, skipFee: 100000, recommended: false }
+        { id: 'kt_ess',   name: '필수팩L', monthly: 9900, priceLabel: '월 9,900원', periodLabel: 'M+4 (당월+4개월 · 실 부담 49,500원)', keepCost: 49500, skipFee: 60000, recommended: true },
+        { id: 'kt_qanda', name: '콴다 프리미엄', monthly: 16500, priceLabel: '월 16,500원', periodLabel: 'M+5 (당월+5개월 · 실 부담 99,000원)', keepCost: 99000, skipFee: 50000, recommended: false },
+        { id: 'kt_ins',   name: '휴대폰 보험 (기종별 파손)', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+3 (당월+3개월)', keepCost: 0, skipFee: 50000, recommended: true },
+        { id: 'kt_007',   name: '00700 국제전화', monthly: 11000, priceLabel: '월 11,000원', periodLabel: '185일', keepCost: 66000, skipFee: 50000, recommended: false }
       ],
       'LGU+': [
-        { id: 'lg_ins',   name: '파손 보험', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+3 (4개월 · 보험료 기종별)', keepCost: 0, skipFee: 50000, recommended: true },
-        { id: 'lg_sam',   name: '교보문고SAM + 구글 원 패키지', monthly: 16500, priceLabel: '월 16,500원', periodLabel: 'M+3 (4개월 · 총 66,000원)', keepCost: 66000, skipFee: 50000, recommended: false },
-        { id: 'lg_vcol',  name: 'V컬러링 음악 감상 + 벨링 콘텐츠팩', monthly: 15400, priceLabel: '월 15,400원', periodLabel: 'M+3 (4개월 · 총 61,600원)', keepCost: 61600, skipFee: 50000, recommended: false },
-        { id: 'lg_watch', name: '스마트 워치 동시 가입', monthly: 0, priceLabel: '무료', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: false },
-        { id: 'lg_007',   name: '00700 국제전화', monthly: 11000, priceLabel: '월 11,000원', periodLabel: '185일', keepCost: 66000, skipFee: 50000, recommended: false },
-        { id: 'lg_sono',  name: '소노U라이프', monthly: 0, priceLabel: '월 88,000원 (전액 캐쉬백)', periodLabel: '19회 납부 후 해지 · 다음 달 말일 전액 캐쉬백', keepCost: 0, skipFee: 100000, recommended: false }
+        { id: 'lg_vcol',  name: 'V컬러링 음악감상+벨링콘텐츠팩', monthly: 15400, priceLabel: '월 15,400원', periodLabel: 'M+3 (당월+3개월 · 실 부담 46,200원)', keepCost: 46200, skipFee: 60000, recommended: true },
+        { id: 'lg_sam',   name: '교보문고 sam+구글원', monthly: 16500, priceLabel: '월 16,500원', periodLabel: 'M+3 (당월+3개월 · 실 부담 49,500원)', keepCost: 49500, skipFee: 60000, recommended: true },
+        { id: 'lg_ins',   name: '휴대폰 보험 (기종별 파손)', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+3 (당월+3개월)', keepCost: 0, skipFee: 50000, recommended: true },
+        { id: 'lg_007',   name: '00700 국제전화', monthly: 11000, priceLabel: '월 11,000원', periodLabel: '185일', keepCost: 66000, skipFee: 50000, recommended: false }
       ]
     };
 
@@ -2618,7 +2613,7 @@
       cards: {
         'SKT':  { priceWon: -200000, mode: 'gongsi', planId: 'sk_109',    plan: 109000, bundleId: 'none', bundle: 0, addons: makeDefaultAddons('SKT'),  unavailable: false },
         'KT':   { priceWon: -650000, mode: 'gongsi', planId: 'kt_double', plan: 120000, bundleId: 'none', bundle: 0, addons: makeDefaultAddons('KT'),   unavailable: false },
-        'LGU+': { priceWon: -650000, mode: 'gongsi', planId: 'lg_125',    plan: 125000, bundleId: 'none', bundle: 0, addons: makeDefaultAddons('LGU+'), unavailable: false }
+        'LGU+': { priceWon: -650000, mode: 'gongsi', planId: 'lg_115',    plan: 115000, bundleId: 'none', bundle: 0, addons: makeDefaultAddons('LGU+'), unavailable: false }
       }
     };
     function populateCmpModels() {
